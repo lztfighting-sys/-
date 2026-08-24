@@ -1,0 +1,17 @@
+{
+  "name": "安全员C类考核刷题宝",
+  "short_name": "安管C类刷题",
+  "description": "专职安全员C类考试全套离线真题库练习系统",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#2563eb",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

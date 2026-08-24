@@ -1,0 +1,8 @@
+{
+  "name": "Remix 安全生产考核题库 (专职安全员C类) \u0026 离线刷题宝",
+  "description": "专为手机与PC打造的离线题库练习系统，内置专职安全生产管理人员(C类)考核完整真题库，支持批量导入导出2000+题目、顺序练习、背题模式、错题本重练、收藏夹、全真模拟考场及学习进度分析。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

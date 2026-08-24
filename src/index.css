@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+}
+
+/* Eye-care theme background & colors */
+html.theme-eye {
+  background-color: #f1f8f3;
+  color: #1a3322;
+}
+
+html.theme-eye .bg-white {
+  background-color: #fafdF8;
+  border-color: #e2ece3;
+}
+
+/* Custom Hide Scrollbar Utility */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
